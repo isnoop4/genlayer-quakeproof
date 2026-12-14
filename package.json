@@ -1,0 +1,20 @@
+{
+  "author": "",
+  "dependencies": {
+    "genlayer-js": "^2.2.0",
+    "viem": "^2.58.8"
+  },
+  "description": "QuakeProof - consensus that a USGS earthquake had a claimed magnitude, on GenLayer",
+  "keywords": [],
+  "license": "ISC",
+  "name": "quakeproof",
+  "scripts": {
+    "deploy": "node deploy/deploy.mjs",
+    "lint": ".venv/bin/genvm-lint check contracts/quakeproof.py",
+    "live-check": "node deploy/live-check.mjs",
+    "test": ".venv/bin/python -m pytest tests/ -v",
+    "test:logic": "python3 tests/test_logic.py"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

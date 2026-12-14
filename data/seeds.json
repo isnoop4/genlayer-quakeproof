@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "claimed_mag_x10": 54,
+      "expected_verdict": "CONFIRMED",
+      "tag": "confirmed",
+      "usgs_event_id": "us7000u61t"
+    },
+    {
+      "claimed_mag_x10": 74,
+      "expected_verdict": "REFUTED",
+      "note": "Same real event, magnitude inflated by 20 tenths (M7.4 claimed vs M5.4 observed).",
+      "tag": "refuted",
+      "usgs_event_id": "us7000u61t"
+    },
+    {
+      "claimed_mag_x10": 54,
+      "expected_verdict": "NOT_FOUND",
+      "note": "Invented event id; USGS answered HTTP 404 for it at seed time.",
+      "tag": "not_found",
+      "usgs_event_id": "zzfakequakeproof0000"
+    }
+  ],
+  "event": {
+    "mag_type": "mww",
+    "observed_mag": 5.4,
+    "observed_mag_x10": 54,
+    "place": "79 km ENE of Dingxi, China",
+    "status": "reviewed",
+    "time_ms": 1797196401074,
+    "usgs_event_id": "us7000u61t"
+  },
+  "fetched_at": "2026-12-14T02:18:42Z",
+  "note": "Seed event picked from the five most recent M>=4.5 events at fetch time; its record was then read back with eventid=us7000u61t (single GeoJSON Feature, mag 5.4, magType mww, status reviewed). USGS revises magnitudes: the true claim allows the contract's +-1 tenth tolerance, but a revision of 0.2 or more before the live check would make it REFUTED instead of CONFIRMED. Re-check the event magnitude immediately before running the live check and update claimed_mag_x10 here if it moved.",
+  "source": "USGS FDSN event API, https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5&orderby=time&minmagnitude=4.5"
+}
