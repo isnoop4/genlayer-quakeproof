@@ -1,0 +1,11 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "deployer": "0xfD7d408f5Cc0A4d507bDc41c48B4A00A8C9Fc399",
+  "deployTx": "0xb6ba6f0280977a5ab12d38593a2f36d9c63bd73d3a9b5a62e9e994e416a866f4",
+  "deployStatus": "FINALIZED / MAJORITY_AGREE / FINISHED_WITH_RETURN",
+  "contractAddress": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+  "explorer": "https://explorer-studio.genlayer.com/address/0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+  "owner": "0xfd7d408f5cc0a4d507bdc41c48b4a00a8c9fc399"
+}

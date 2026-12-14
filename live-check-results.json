@@ -1,0 +1,310 @@
+{
+  "network": "studionet",
+  "chainId": 61999,
+  "version": "quakeproof-1",
+  "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+  "explorer": "https://explorer-studio.genlayer.com/address/0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+  "seeds": {
+    "cases": [
+      {
+        "claimed_mag_x10": 54,
+        "expected_verdict": "CONFIRMED",
+        "tag": "confirmed",
+        "usgs_event_id": "us7000u61t"
+      },
+      {
+        "claimed_mag_x10": 74,
+        "expected_verdict": "REFUTED",
+        "note": "Same real event, magnitude inflated by 20 tenths (M7.4 claimed vs M5.4 observed).",
+        "tag": "refuted",
+        "usgs_event_id": "us7000u61t"
+      },
+      {
+        "claimed_mag_x10": 54,
+        "expected_verdict": "NOT_FOUND",
+        "note": "Invented event id; USGS answered HTTP 404 for it at seed time.",
+        "tag": "not_found",
+        "usgs_event_id": "zzfakequakeproof0000"
+      }
+    ],
+    "event": {
+      "mag_type": "mww",
+      "observed_mag": 5.4,
+      "observed_mag_x10": 54,
+      "place": "79 km ENE of Dingxi, China",
+      "status": "reviewed",
+      "time_ms": 1797196401074,
+      "usgs_event_id": "us7000u61t"
+    },
+    "fetched_at": "2026-12-14T02:18:42Z",
+    "note": "Seed event picked from the five most recent M>=4.5 events at fetch time; its record was then read back with eventid=us7000u61t (single GeoJSON Feature, mag 5.4, magType mww, status reviewed). USGS revises magnitudes: the true claim allows the contract's +-1 tenth tolerance, but a revision of 0.2 or more before the live check would make it REFUTED instead of CONFIRMED. Re-check the event magnitude immediately before running the live check and update claimed_mag_x10 here if it moved.",
+    "source": "USGS FDSN event API, https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5&orderby=time&minmagnitude=4.5"
+  },
+  "startedAt": "2026-12-14T02:44:58.919Z",
+  "resumed": true,
+  "accounts": {
+    "caller": "0x65074bD4E822BAB6b89E549DE2f1763Ba4C2E5d3"
+  },
+  "transactions": {
+    "submit claim confirmed": {
+      "tx": "0xfdb6685c69a357614c61ac5ee14dce729d7a3d0375626047c661ffbc35dc012e",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    },
+    "verify confirmed": {
+      "tx": "0x0ad7fe46e3079eff3e06c629d9a92980511623518181926e026828a7c80e4f6b",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    },
+    "submit claim refuted": {
+      "tx": "0x61a1f5bf4c33948d4a5fd025db1c337b160b6c1342b2e0b032d69c34838f215f",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    },
+    "verify refuted": {
+      "tx": "0xba248cb17690c9364bc65aebe73e60ad246a9badfed2384742003c6e1ca84c54",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    },
+    "submit claim not_found": {
+      "tx": "0xe66abe76c93709a847bc1957086f1546f571f86cda54b70873353e6e64866f54",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    },
+    "verify not_found": {
+      "tx": "0xca29cdcc9093e1b4695d262c85e9f72053c3df61038400edbfc6043c3be6caa2",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "FINISHED_WITH_RETURN",
+      "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "feeSource": "simulated",
+      "simulationRefused": false,
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+    }
+  },
+  "checks": [
+    {
+      "name": "submit the true claim and verify it",
+      "expect": "CONFIRMED: claimed magnitude within one tenth of the USGS record; recompute_verdict() agrees",
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "seedCase": {
+        "claimed_mag_x10": 54,
+        "expected_verdict": "CONFIRMED",
+        "tag": "confirmed",
+        "usgs_event_id": "us7000u61t"
+      },
+      "claimTx": {
+        "tx": "0xfdb6685c69a357614c61ac5ee14dce729d7a3d0375626047c661ffbc35dc012e",
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "FINISHED_WITH_RETURN",
+        "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+        "feeSource": "simulated",
+        "simulationRefused": false,
+        "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+      },
+      "claimId": 1,
+      "claim": {
+        "id": 1,
+        "usgs_event_id": "us7000u61t",
+        "claimed_mag_x10": 54,
+        "submitted_at": 1797216317
+      },
+      "before": 0,
+      "after": 1,
+      "verificationId": 1,
+      "record": {
+        "id": 1,
+        "claim_id": 1,
+        "usgs_event_id": "us7000u61t",
+        "claimed_mag_x10": 54,
+        "verdict": "CONFIRMED",
+        "outcome": "FOUND",
+        "status": 200,
+        "observed_mag_x10": 54,
+        "diff_x10": 0,
+        "place": "79 km ENE of Dingxi, China",
+        "time_ms": 1797196401074,
+        "verified_at": 1797216379
+      },
+      "recomputed": "CONFIRMED",
+      "pass": true
+    },
+    {
+      "name": "verify the inflated claim",
+      "expect": "REFUTED: same event claimed 20 tenths above the USGS record; recompute_verdict() agrees",
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "seedCase": {
+        "claimed_mag_x10": 74,
+        "expected_verdict": "REFUTED",
+        "note": "Same real event, magnitude inflated by 20 tenths (M7.4 claimed vs M5.4 observed).",
+        "tag": "refuted",
+        "usgs_event_id": "us7000u61t"
+      },
+      "claimTx": {
+        "tx": "0x61a1f5bf4c33948d4a5fd025db1c337b160b6c1342b2e0b032d69c34838f215f",
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "FINISHED_WITH_RETURN",
+        "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+        "feeSource": "simulated",
+        "simulationRefused": false,
+        "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+      },
+      "claimId": 2,
+      "claim": {
+        "id": 2,
+        "usgs_event_id": "us7000u61t",
+        "claimed_mag_x10": 74,
+        "submitted_at": 1797216440
+      },
+      "before": 1,
+      "after": 2,
+      "verificationId": 2,
+      "record": {
+        "id": 2,
+        "claim_id": 2,
+        "usgs_event_id": "us7000u61t",
+        "claimed_mag_x10": 74,
+        "verdict": "REFUTED",
+        "outcome": "FOUND",
+        "status": 200,
+        "observed_mag_x10": 54,
+        "diff_x10": 20,
+        "place": "79 km ENE of Dingxi, China",
+        "time_ms": 1797196401074,
+        "verified_at": 1797216501
+      },
+      "recomputed": "REFUTED",
+      "pass": true
+    },
+    {
+      "name": "verify the invented event id",
+      "expect": "NOT_FOUND: USGS answers 404 for the fake id; recompute_verdict() agrees",
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "seedCase": {
+        "claimed_mag_x10": 54,
+        "expected_verdict": "NOT_FOUND",
+        "note": "Invented event id; USGS answered HTTP 404 for it at seed time.",
+        "tag": "not_found",
+        "usgs_event_id": "zzfakequakeproof0000"
+      },
+      "claimTx": {
+        "tx": "0xe66abe76c93709a847bc1957086f1546f571f86cda54b70873353e6e64866f54",
+        "status": "FINALIZED",
+        "consensus": "MAJORITY_AGREE",
+        "execution": "FINISHED_WITH_RETURN",
+        "to_address": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+        "feeSource": "simulated",
+        "simulationRefused": false,
+        "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30"
+      },
+      "claimId": 3,
+      "claim": {
+        "id": 3,
+        "usgs_event_id": "zzfakequakeproof0000",
+        "claimed_mag_x10": 54,
+        "submitted_at": 1797216562
+      },
+      "before": 2,
+      "after": 3,
+      "verificationId": 3,
+      "record": {
+        "id": 3,
+        "claim_id": 3,
+        "usgs_event_id": "zzfakequakeproof0000",
+        "claimed_mag_x10": 54,
+        "verdict": "NOT_FOUND",
+        "outcome": "NOT_FOUND",
+        "status": 404,
+        "observed_mag_x10": -1000,
+        "diff_x10": -1,
+        "place": "",
+        "time_ms": 0,
+        "verified_at": 1797216623
+      },
+      "recomputed": "NOT_FOUND",
+      "pass": true
+    },
+    {
+      "name": "read back all three verification records",
+      "expect": "list_verifications() returns NOT_FOUND, REFUTED and CONFIRMED, newest first",
+      "contract": "0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30",
+      "list": [
+        {
+          "id": 3,
+          "claim_id": 3,
+          "usgs_event_id": "zzfakequakeproof0000",
+          "claimed_mag_x10": 54,
+          "verdict": "NOT_FOUND",
+          "outcome": "NOT_FOUND",
+          "status": 404,
+          "observed_mag_x10": -1000,
+          "diff_x10": -1,
+          "place": "",
+          "time_ms": 0,
+          "verified_at": 1797216623
+        },
+        {
+          "id": 2,
+          "claim_id": 2,
+          "usgs_event_id": "us7000u61t",
+          "claimed_mag_x10": 74,
+          "verdict": "REFUTED",
+          "outcome": "FOUND",
+          "status": 200,
+          "observed_mag_x10": 54,
+          "diff_x10": 20,
+          "place": "79 km ENE of Dingxi, China",
+          "time_ms": 1797196401074,
+          "verified_at": 1797216501
+        },
+        {
+          "id": 1,
+          "claim_id": 1,
+          "usgs_event_id": "us7000u61t",
+          "claimed_mag_x10": 54,
+          "verdict": "CONFIRMED",
+          "outcome": "FOUND",
+          "status": 200,
+          "observed_mag_x10": 54,
+          "diff_x10": 0,
+          "place": "79 km ENE of Dingxi, China",
+          "time_ms": 1797196401074,
+          "verified_at": 1797216379
+        }
+      ],
+      "owner": "0xfd7d408f5cc0a4d507bdc41c48b4a00a8c9fc399",
+      "pass": true
+    }
+  ],
+  "passed": 4,
+  "failed": 0,
+  "finishedAt": "2026-12-14T02:52:14.854Z",
+  "rpcRequests": 1
+}

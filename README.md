@@ -17,7 +17,7 @@ This is a building block, not an app: no frontend, no token, no money moves.
 
 ## Deployment (studionet, chain 61999)
 
-- **Contract:** TBD — not yet deployed.
+- **Contract:** [0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30](https://explorer-studio.genlayer.com/address/0xdCb38E861A3105eBe6D2c4AFd999146F178Bac30) on studionet.
 - **Deployer / owner:** `0xfD7d408f5Cc0A4d507bDc41c48B4A00A8C9Fc399`
 - **Live check:** not yet run. The seeded cases are in `data/seeds.json`;
   `deploy/live-check.mjs` submits and verifies all three and writes
